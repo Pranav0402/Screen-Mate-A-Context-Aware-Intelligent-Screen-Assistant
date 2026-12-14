@@ -1,0 +1,24 @@
+# GUI
+PyQt5
+
+# Screen capture & automation
+mss
+pyautogui
+pygetwindow
+
+# Computer vision & OCR
+opencv-python
+easyocr
+ultralytics
+torch
+torchvision  # needed by easyocr
+
+# Audio & speech recognition
+SpeechRecognition
+pyaudio  # required for Microphone()
+pyttsx3
+google-genai
+
+# System/process utilities
+psutil
+pywin32  # for win32gui, win32process

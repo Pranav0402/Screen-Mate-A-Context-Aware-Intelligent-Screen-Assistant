@@ -1,0 +1,66 @@
+train: train/images
+val: valid/images
+test: test/images
+
+names: 
+  0: Action Bar
+  1: BackgroundImage
+  2: Bottom_Navigation
+  3: Button
+  4: Button-Outlined
+  5: Button-filled
+  6: Call to Action
+  7: Card
+  8: CheckBox
+  9: Checkbox-Checked
+  10: Checkbox-UnChecked
+  11: CheckedTextView
+  12: Chips
+  13: Consistency
+  14: Contrast
+  15: Drawer
+  16: DropDown
+  17: EditText
+  18: Header with Title
+  19: Horizontal Alignment
+  20: Icon
+  21: Icon as Visual Metaphor
+  22: Icon with Label
+  23: Icon-Button
+  24: Image
+  25: ImageButton
+  26: ImageView
+  27: In Focus Popup
+  28: Input
+  29: Link
+  30: List Item
+  31: Map
+  32: Meaningful Placeholder Text
+  33: Modal
+  34: Multi_Tab
+  35: On-Off Switch
+  36: PageIndicator
+  37: Profile-image
+  38: ProgressBar
+  39: Proximity
+  40: RadioButton
+  41: RatingBar
+  42: SeekBar
+  43: Slider
+  44: Spinner
+  45: Switch
+  46: Text
+  47: Text Button
+  48: Text-Input
+  49: TextButton
+  50: TextView
+  51: Toggle-Checked
+  52: Toggle-Unchecked
+  53: Toolbar
+  54: UpperTaskBar
+  55: Video
+  56: Visual Cue - Horizontal Scroll
+  57: Visual Cue - Tap
+  58: button
+  59: field
+  60: link
